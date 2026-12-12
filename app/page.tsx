@@ -33,21 +33,21 @@ const projects = [
     name: "Fantasy Breakout Board",
     description:
       "A live tool that ranks fantasy football players by breakout potential: combining opportunity, catalyst, efficiency, and value into a single score rather than measuring how good they already are.",
-    live: "https://jonginevro.com/breakout-board/",
+    live: "/breakout-board/",
     source: "https://github.com/jonginevro/breakout-board",
   },
   {
     name: "Homebase",
     description:
       "MLB live scores, standings, and player stats. A fast React app that pulls real-time game data straight from the MLB Stats API.",
-    live: "https://jonginevro.com/homebase/",
+    live: "/homebase/",
     source: "https://github.com/jonginevro/homebase-v2",
   },
   {
     name: "NBA Momentum Charts",
     description:
       "World-Cup-style momentum charts for every NBA game of the 2025-26 season, built from play-by-play data with a time-decayed scoring model.",
-    live: "https://jonginevro.com/momentum/",
+    live: "/momentum/",
     source: "https://github.com/jonginevro/nba-momentum-charts",
   },
 ]
