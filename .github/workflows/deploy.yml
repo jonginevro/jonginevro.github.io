@@ -40,10 +40,10 @@ jobs:
           mkdir -p "$GITHUB_WORKSPACE/out/momentum"
           cp -r "$RUNNER_TEMP/nba/docs/." "$GITHUB_WORKSPACE/out/momentum/"
 
-      # 4. breakout-board is a live Streamlit app
+      # 4. breakout-board moved to footballtoolkit.com; keep the old URL working
       - name: Add breakout-board redirect
         env:
-          BREAKOUT_URL: https://breakout-board.streamlit.app
+          BREAKOUT_URL: https://footballtoolkit.com/breakouts/
         run: |
           mkdir -p "$GITHUB_WORKSPACE/out/breakout-board"
           cat > "$GITHUB_WORKSPACE/out/breakout-board/index.html" <<EOF
@@ -64,7 +64,11 @@ jobs:
           </html>
           EOF
 
-      # 5. Publish the combined output
+      # 5. Past versions of the site -> ./out/archive
+      - name: Add archive
+        run: cp -r archive "$GITHUB_WORKSPACE/out/archive"
+
+      # 6. Publish the combined output
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
