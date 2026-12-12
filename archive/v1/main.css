@@ -1,0 +1,165 @@
+body {
+	margin: 0;
+	font-family:  arial;
+}
+
+body {
+	overflow: scroll;
+  }
+
+header {
+	background-color: black;
+	background-image: url("Content/unnamed.png");
+	background-size: 100%;
+	background-position: top;
+	color: white;
+	padding: 100px 15px 0 15px;
+	
+}
+
+header h1 {
+	margin: 0;
+	display: inline;
+	font-size: 40px;
+}
+
+nav ul {
+	margin: 0;
+	padding: 0 0 0 30px;
+	display: inline;
+}
+
+nav ul li {
+	background: black;
+	color: white;
+	display:  inline-block;
+	list-style-type: none;
+	padding: 5px 15px;
+	font-size: 20px;
+}
+
+ul.icon {
+	float: right;
+	padding: 14px;
+}
+
+li.icon {
+	padding: 5px 10px;
+}
+
+/* Make Hyperlink white */
+nav ul li a {
+	color: white;
+}
+
+footer a {
+	color: grey;
+}
+
+
+section {
+	background: white;
+	color: black;
+	padding: 20px;
+}
+
+section p {
+	margin-right: 40%;
+}
+
+section ul.short {
+	padding-left: 20px;
+}
+
+
+footer {
+	background: black;
+	color: grey;
+	font-size: 12px;
+	padding: 10px 20px;
+	text-align: center;
+
+}
+
+li.current {
+	background-color: darkslategrey;
+}
+
+
+a:link {text-decoration: none;}
+a:visited {text-decoration: none;}
+a:hover {text-decoration: underline;}
+a:active {text-decoration: none;}
+
+
+.features {
+	background: white;
+	color: black;
+}
+
+.features figure{
+	display: inline-block;
+	margin-right: 0;
+}
+
+.features figure img{
+	border: 1px solid grey;
+	border-radius: 3%;
+}
+
+.features ul {
+	vertical-align: top;
+	font-size: 20px;
+	margin-top: 30px;
+	display: inline-block;
+	width: 60%;
+}
+
+.features li {
+	padding: 15px;
+}
+
+table, th, td {
+	border: 1.5px solid black;
+	border-collapse: collapse;
+}
+
+
+.board td {
+    height: 150px;
+    width: 150px;
+}
+
+.board table, th, td {
+    border: 1.5px solid black;
+    border-collapse: collapse;
+}
+
+.board td div {
+    height: 150px;
+    width: 150px;
+    margin: auto;
+    text-align: center;
+    vertical-align: middle;
+    line-height: 150px;
+    font-size: 150px;
+}
+
+div.panel-head {
+	width: 330px;
+	border: 1px solid darkred;
+	padding: 10px;
+	background-color: darkred;
+	color: white;
+}
+
+div.panel-body {
+	height: 240px;
+	width: 350px;
+	border: 1px solid darkred;
+}
+
+div.primary-panel {
+	display: inline-block;
+	vertical-align: top;
+}
